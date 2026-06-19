@@ -1,0 +1,6 @@
+{
+  "name": "Merplac",
+  "description": "Planta Recicladora de Baterías y Aleaciones de Plomo en Mercedes, Buenos Aires.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
